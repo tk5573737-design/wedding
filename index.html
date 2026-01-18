@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тойға шақыру</title>
+
+    <!-- Шрифтер -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(180deg, #fdfbfb, #f3e7e9);
+            color: #3a3a3a;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: fadeUp 1.5s forwards;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 15px;
+            opacity: 0;
+            animation: fadeUp 1.5s forwards;
+            animation-delay: 0.4s;
+        }
+
+        .names {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin: 20px 0;
+            opacity: 0;
+            animation: fadeUp 1.5s forwards;
+            animation-delay: 0.6s;
+        }
+
+        .text {
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 10px 0;
+            opacity: 0;
+            animation: fadeUp 1.5s forwards;
+            animation-delay: 0.8s;
+        }
+
+        .divider {
+            width: 80px;
+            height: 2px;
+            background: #c9a36a;
+            margin: 25px auto;
+        }
+
+        .date {
+            font-size: 20px;
+            font-weight: 500;
+            margin-top: 15px;
+        }
+
+        .scroll-hint {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 360px) {
+            .title {
+                font-size: 30px;
+            }
+            .names {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1-бет -->
+<section>
+    <div class="title">Тойға шақыру</div>
+    <div class="divider"></div>
+
+    <div class="text">
+        Құрметті ағайын-туыс,<br>
+        дос-жарандар!
+    </div>
+
+    <div class="text">
+        Сіздерді баламыздың<br>
+        ақ некелі тойына арналған<br>
+        салтанатты дастарханымыздың<br>
+        қадірлі қонағы болуға шақырамыз
+    </div>
+
+    <div class="scroll-hint">Төмен қарай сырғытыңыз ↓</div>
+</section>
+
+<!-- 2-бет -->
+<section>
+    <div class="subtitle">Той иелері</div>
+
+    <div class="names">
+        Серікжан – Ғалияш
+    </div>
+
+    <div class="text">
+        Шакировтар әулеті
+    </div>
+</section>
+
+<!-- 3-бет -->
+<section>
+    <div class="subtitle">Той салтанаты</div>
+
+    <div class="names">
+        Дарын & Айдана
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="date">
+        22 наурыз
+    </div>
+
+    <div class="text">
+        Сағат 18:00
+    </div>
+
+    <div class="text">
+        Қуанышымызға ортақтасып,<br>
+        ақ тілегіңізді білдірсеңіз,<br>
+        біз үшін үлкен мәртебе болар еді
+    </div>
+</section>
+
+</body>
+</html>
